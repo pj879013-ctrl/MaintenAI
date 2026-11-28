@@ -1,5 +1,13 @@
 # MaintenAI – AI-Powered Predictive Maintenance Platform
 
+## 🚀 Live Demo
+
+**Try MaintenAI here:**
+
+[🌐 Launch MaintenAI Application](https://maintenai-u2dygtsnjkvtlhjeokqqhm.streamlit.app/)
+
+Experience AI-powered machine failure prediction, interactive dashboards, SHAP explainability, and downloadable maintenance reports.
+
 ## Project Overview
 
 MaintenAI is a machine learning-based predictive maintenance platform designed to predict potential machine failures using industrial sensor data.
