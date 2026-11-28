@@ -1,0 +1,4 @@
+{
+    "best_model": "XGBoost",
+    "selection_metric": "Validation F1 Score"
+}
